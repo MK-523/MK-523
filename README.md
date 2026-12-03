@@ -28,11 +28,11 @@
 
 ### 🧭 Snapshot
 
-I am a **Computer Science student at UCLA** interested in **distributed systems**, **backend infrastructure**, **performance engineering**, and tools that make complex systems easier to understand and use.
+I am a **Computer Science student at UCLA** interested in **distributed systems**, **backend infrastructure**, **performance engineering**.
 
 - 🏛️ **Education:** B.S. in Computer Science at **UCLA** (Expected 2028)
-- 🧱 **Experience:** Software Engineering / Machine Learning Engineering Intern at **Flex** (2026)
-- 🔭 **Research:** Undergraduate Research Assistant in the **UCLA Programmable Software Systems Lab**, studying serverless runtime performance, JIT warmup, and reusable compilation artifacts
+- 🧱 **Experience:** Software Engineering at **Flex** (2026)
+- 🔭 **Research:** Undergraduate Research Assistant in the **UCLA Programmable Software Systems Lab**
 - 🎯 **Chess:** **Former US Chess Top 100 Junior** and Co-Founder of **[ChessStalker](https://chessstalker.com/)**, an opponent-analysis platform [featured throughout a 29-minute video on GM Hikaru Nakamura's official channel](https://www.youtube.com/watch?v=lHFyIkjdGf0)
 
 ---
